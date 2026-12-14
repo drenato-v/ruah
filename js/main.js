@@ -21,26 +21,26 @@ const flut=(tipos)=>tipos.map((t,i)=>{const[l,tp,s,r]=VAGAS[i%6];return `<div cl
 const P='img/produtos/';
 const CARD=[
  {id:'cafes',titulo:'Cafés',bg:'#D9A441',fg:'#2A1416',ativo:'#2A1416',ativoFg:'#F3ECDA',script:'café',itens:[
-  {n:'Espresso',s:'curto e intenso',d:'Grãos moídos na hora e extração no capricho, com aquela crema dourada. Pequeno no tamanho, grande no sabor.',t:['Passado na hora','Puro'],img:P+'espresso.webp',f:['grao','grao','folha','grao','grao','coracao']},
-  {n:'Café com chantilly',s:'cremoso por cima',d:'Café quentinho coberto com chantilly e uma pitadinha de canela. Docinho na medida.',t:['Com chantilly','Docinho'],img:P+'cafe-com-chantilly.webp',f:['canela','grao','coracao','canela','grao','coracao']},
-  {n:'Cappuccino',s:'espuma cremosa',d:'Espresso, leite vaporizado e uma camada de espuma cremosa, com aquele coraçãozinho por cima.',t:['Com arte no leite','Cremoso'],img:'img/cafe.webp',f:['canela','grao','coracao','choco','grao','canela']},
+  {id:'espresso',n:'Espresso',s:'curto e intenso',d:'Grãos moídos na hora e extração no capricho, com aquela crema dourada. Pequeno no tamanho, grande no sabor.',t:['Passado na hora','Puro'],img:P+'espresso.webp',f:['grao','grao','folha','grao','grao','coracao']},
+  {id:'espresso-chantilly',n:'Café com chantilly',s:'cremoso por cima',d:'Café quentinho coberto com chantilly e uma pitadinha de canela. Docinho na medida.',t:['Com chantilly','Docinho'],img:P+'cafe-com-chantilly.webp',f:['canela','grao','coracao','canela','grao','coracao']},
+  {id:'cappuccino-italiano',n:'Cappuccino',s:'espuma cremosa',d:'Espresso, leite vaporizado e uma camada de espuma cremosa, com aquele coraçãozinho por cima.',t:['Com arte no leite','Cremoso'],img:'img/cafe.webp',f:['canela','grao','coracao','choco','grao','canela']},
   {n:'Café coado',s:'na xícara',d:'O cafezinho de todo dia, passado na hora e servido bem quente.',t:['Clássico','Quentinho'],img:P+'cafe-coado.webp',f:['grao','folha','grao','coracao','grao','grao']},
-  {n:'Chocolate quente',s:'com raspas de chocolate',d:'Chocolate cremoso e quentinho, finalizado com raspas de chocolate. Abraço em forma de bebida.',t:['Cremoso','Com raspas'],img:P+'chocolate-quente.webp',alto:true,f:['choco','coracao','choco','canela','choco','grao']},
-  {n:'Chá',s:'no bule de vidro',d:'Folhas frescas em infusão no bule de vidro, servido quentinho na xícara.',t:['Folhas frescas','Quentinho'],img:P+'cha.webp',f:['folha','folha','coracao','folha','folha','grao']}
+  {id:'chocolate-quente',n:'Chocolate quente',s:'com raspas de chocolate',d:'Chocolate cremoso e quentinho, finalizado com raspas de chocolate. Abraço em forma de bebida.',t:['Cremoso','Com raspas'],img:P+'chocolate-quente.webp',alto:true,f:['choco','coracao','choco','canela','choco','grao']},
+  {id:'chas',n:'Chá',s:'no bule de vidro',d:'Folhas frescas em infusão no bule de vidro, servido quentinho na xícara.',t:['Folhas frescas','Quentinho'],img:P+'cha.webp',f:['folha','folha','coracao','folha','folha','grao']}
  ]},
  {id:'comer',titulo:'Pra comer',bg:'#5B1D22',fg:'#F3ECDA',ativo:'#F3ECDA',ativoFg:'#5B1D22',script:'fome',itens:[
-  {n:'Pão c/ requeijão',s:'gratinado',d:'Casquinha dourada por cima e requeijão derretendo por dentro. Aquela pedida clássica de quando bate uma fominha.',t:['Gratinado','Não passa pro lado'],img:P+'pao-requeijao-gratinado.webp',f:['queijo','queijo','folha','queijo','grao','queijo']},
-  {n:'Pão de queijo',s:'saindo do forno',d:'Casquinha crocante, miolo puxa-puxa. Combina com qualquer café do cardápio — e tem combo!',t:['Quentinho','Mineirinho'],img:P+'pao-de-queijo.webp',f:['queijo','folha','queijo','grao','queijo','folha']},
-  {n:'Misto quente',s:'na chapa',d:'Pão, presunto e queijo derretido, prensado na chapa até ficar douradinho e marcado.',t:['Na chapa','Derretido'],img:P+'misto-quente.webp',f:['queijo','folha','queijo','queijo','grao','folha']},
+  {id:'pao-requeijao',n:'Pão c/ requeijão',s:'gratinado',d:'Casquinha dourada por cima e requeijão derretendo por dentro. Aquela pedida clássica de quando bate uma fominha.',t:['Gratinado','Não passa pro lado'],img:P+'pao-requeijao-gratinado.webp',f:['queijo','queijo','folha','queijo','grao','queijo']},
+  {id:'pao-de-queijo',n:'Pão de queijo',s:'saindo do forno',d:'Casquinha crocante, miolo puxa-puxa. Combina com qualquer café do cardápio — e tem combo!',t:['Quentinho','Mineirinho'],img:P+'pao-de-queijo.webp',f:['queijo','folha','queijo','grao','queijo','folha']},
+  {id:'misto-quente',n:'Misto quente',s:'na chapa',d:'Pão, presunto e queijo derretido, prensado na chapa até ficar douradinho e marcado.',t:['Na chapa','Derretido'],img:P+'misto-quente.webp',f:['queijo','folha','queijo','queijo','grao','folha']},
   {n:'Pão na chapa',s:'com queijo',d:'Pão francês na chapa, crocante por fora, com queijo escorrendo por dentro.',t:['Crocante','Queijo derretido'],img:P+'pao-na-chapa-queijo.webp',f:['queijo','grao','queijo','folha','queijo','grao']},
-  {n:'Croissant',s:'folhado e amanteigado',d:'Massa folhada, dourada e amanteigada. Vai bem com um espresso curtinho.',t:['Folhado','Dourado'],img:P+'croissant.webp',f:['grao','folha','coracao','grao','folha','grao']},
-  {n:'Salgado assado',s:'quentinho',d:'Salgado assado com casquinha de queijo gratinado. Pergunte no balcão os sabores do dia.',t:['Assado','Sabores do dia'],img:P+'salgado-assado.webp',f:['queijo','folha','queijo','grao','queijo','folha']},
-  {n:'Bolo do dia',s:'fatia caseira',d:'Bolos deliciosos, como o de cenoura com cobertura de chocolate. Uma receita caseira pra acompanhar o café.',t:['Caseiro','Muda todo dia'],img:P+'bolo-cenoura-chocolate.webp',f:['choco','coracao','choco','morango','choco','folha']}
+  {id:'croissant',n:'Croissant',s:'folhado e amanteigado',d:'Massa folhada, dourada e amanteigada. Vai bem com um espresso curtinho.',t:['Folhado','Dourado'],img:P+'croissant.webp',f:['grao','folha','coracao','grao','folha','grao']},
+  {id:'salgados',n:'Salgado assado',s:'quentinho',d:'Salgado assado com casquinha de queijo gratinado. Pergunte no balcão os sabores do dia.',t:['Assado','Sabores do dia'],img:P+'salgado-assado.webp',f:['queijo','folha','queijo','grao','queijo','folha']},
+  {id:'bolo-cobertura',n:'Bolo do dia',s:'fatia caseira',d:'Bolos deliciosos, como o de cenoura com cobertura de chocolate. Uma receita caseira pra acompanhar o café.',t:['Caseiro','Muda todo dia'],img:P+'bolo-cenoura-chocolate.webp',f:['choco','coracao','choco','morango','choco','folha']}
  ]},
  {id:'gelados',titulo:'Gelados',bg:'#1E5646',fg:'#F3ECDA',ativo:'#D9A441',ativoFg:'#2A1416',script:'gelo',itens:[
   {n:'Cappuccino ice',s:'gelado e cremoso',d:'Cappuccino batido com gelo, servido na taça. Refrescante pros dias quentes de Rio Preto.',t:['Refrescante','Cremoso'],img:P+'cappuccino-ice.webp',alto:true,f:['gelo','grao','gelo','choco','gelo','grao']},
-  {n:'Soda italiana',s:'com gelo e limão',d:'Água com gás, xarope de fruta, bastante gelo e uma rodela de limão. Leve e colorida.',t:['Gaseificada','Refrescante'],img:P+'soda-italiana.webp',alto:true,f:['gelo','folha','gelo','gelo','folha','gelo']},
-  {n:'Energético',s:'bem gelado',d:'Já pegou o seu? Energético geladinho pra dar aquele gás no dia.',t:['Gelado','Pra dar um gás'],img:P+'energetico.webp',alto:true,f:['gelo','gelo','folha','gelo','gelo','folha']}
+  {id:'soda-italiana',n:'Soda italiana',s:'com gelo e limão',d:'Água com gás, xarope de fruta, bastante gelo e uma rodela de limão. Leve e colorida.',t:['Gaseificada','Refrescante'],img:P+'soda-italiana.webp',alto:true,f:['gelo','folha','gelo','gelo','folha','gelo']},
+  {id:'energetico',n:'Energético',s:'bem gelado',d:'Já pegou o seu? Energético geladinho pra dar aquele gás no dia.',t:['Gelado','Pra dar um gás'],img:P+'energetico.webp',alto:true,f:['gelo','gelo','folha','gelo','gelo','folha']}
  ]}
 ];
 const paineis=document.getElementById('paineis');
@@ -51,15 +51,18 @@ paineis.innerHTML=CARD.map(c=>`<div class="painel" id="${c.id}" style="backgroun
   <div class="abas" role="tablist" aria-label="${c.titulo}">${c.itens.map((it,i)=>`<button class="aba" role="tab" id="${c.id}-${i}" aria-selected="${i===0}" data-i="${i}">${it.img?`<img src="${it.img}" alt="">`:it.arte()}<span><b>${it.n}</b><small>${it.s}</small></span></button>`).join('')}</div>
   <button class="seta-btn" data-dir="1" aria-label="Próximo item">›</button></div>
   <div class="palco" aria-live="polite"></div><p class="desc"></p>
-  <a class="btn" style="background:${c.ativo};color:${c.ativoFg}" href="#visite">Vem provar na Ruah ›</a>
+  <span class="painel-acao" style="--bb:${c.ativo};--bf:${c.ativoFg}"></span>
   </div></div>`).join('')+`<p class="aviso wrap">Itens, sabores e preços podem variar — confira as novidades no balcão e no Instagram.</p>`;
 CARD.forEach(c=>{
-  const el=document.getElementById(c.id),palco=el.querySelector('.palco'),desc=el.querySelector('.desc'),abas=[...el.querySelectorAll('.aba')];let atual=0;
+  const el=document.getElementById(c.id),palco=el.querySelector('.palco'),desc=el.querySelector('.desc'),acao=el.querySelector('.painel-acao'),abas=[...el.querySelectorAll('.aba')];let atual=0;
   const mostra=(i,rola=true)=>{atual=(i+c.itens.length)%c.itens.length;const it=c.itens[atual];
     abas.forEach((a,k)=>a.setAttribute('aria-selected',k===atual));
     if(rola){const ab=el.querySelector('.abas'),r=abas[atual].getBoundingClientRect(),q=ab.getBoundingClientRect();ab.scrollBy({left:(r.left+r.width/2)-(q.left+q.width/2),behavior:'smooth'})}
     palco.innerHTML=`<div class="fundo-script">Ruah</div>${flut(it.f)}<div class="heroi${it.alto?' alto':''}">${it.img?`<img src="${it.img}" alt="${it.n} da Ruah Cafeteria">`:it.arte()}</div><span class="tag t1">${it.t[0]}</span><span class="tag t2">${it.t[1]}</span>`;
-    desc.textContent=it.d};
+    desc.textContent=it.d;
+    const S=window.RuahSacola,info=it.id&&S&&S.item(it.id);
+    acao.innerHTML=info?`<button type="button" class="btn" data-mais="${it.id}">Pôr na sacola · ${S.brl(info.p)}</button><a class="link-menu" href="#menu-completo">ver cardápio completo</a>`
+      :`<a class="btn seta" href="#menu-completo">Ver preços no cardápio</a>`};
   abas.forEach(a=>a.addEventListener('click',()=>mostra(+a.dataset.i)));
   el.querySelectorAll('.seta-btn').forEach(b=>b.addEventListener('click',()=>mostra(atual+ +b.dataset.dir)));
   el.querySelector('.abas').addEventListener('keydown',e=>{if(e.key==='ArrowRight'){mostra(atual+1);abas[atual].focus()}if(e.key==='ArrowLeft'){mostra(atual-1);abas[atual].focus()}});

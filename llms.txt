@@ -1,13 +1,14 @@
 # Ruah Cafeteria
 
-> Cafeteria na Av. Arthur Nonato, 4001, Vila Sinibaldi, em São José do Rio Preto (SP), no anexo da Igreja Casa Viva Church. Café passado na hora, bebidas geladas, pão de queijo, lanches na chapa e bolos caseiros. Aberta de terça a domingo, a partir das 8h (fechada às segundas). Combos de pão de queijo mini + café espresso a partir de R$ 9.
+> Cafeteria na Av. Arthur Nonato, 4001, Vila Sinibaldi, em São José do Rio Preto (SP), no anexo da Igreja Casa Viva Church. Café passado na hora, bebidas geladas, pão de queijo, lanches na chapa e bolos caseiros. Aberta de terça a domingo, das 8h às 21h (fechada às segundas). Pedidos pelo WhatsApp (18) 99656-4845. Combos de pão de queijo mini + café espresso a partir de R$ 9.
 
 Informações rápidas:
 
 - Nome: Ruah Cafeteria ("Ruah" é uma palavra hebraica que significa sopro, fôlego, espírito)
 - Cidade: São José do Rio Preto, SP, Brasil
 - Endereço: Av. Arthur Nonato, 4001 – Vila Sinibaldi, São José do Rio Preto – SP, CEP 15084-000 (anexo da Igreja Casa Viva Church)
-- Horário: terça a domingo, a partir das 8h; segunda-feira fechado
+- Horário: terça a domingo, das 8h às 21h; segunda-feira fechado
+- WhatsApp: (18) 99656-4845 — https://wa.me/5518996564845
 - Instagram: @ruahcafeteria — https://www.instagram.com/ruahcafeteria/
 - Aberta para todo mundo, não só para quem frequenta a igreja
 - Desde 2026
@@ -23,13 +24,16 @@ Informações rápidas:
 - 6 pães de queijo (mini) + 1 café espresso: R$ 15
 - 10 pães de queijo (mini) + 1 café espresso: R$ 20
 
-## Cardápio
+## Cardápio (resumo)
 
-- Cafés e bebidas quentes: espresso, café coado, café com chantilly, cappuccino, chocolate quente, chá
-- Pra comer: pão com requeijão gratinado, pão de queijo, misto quente, pão na chapa com queijo, croissant, salgado assado, bolo do dia (ex.: bolo de cenoura com chocolate)
-- Gelados: cappuccino ice, soda italiana, energético
+- Bebidas quentes: espresso R$ 8, cappuccino italiano R$ 14, cappuccino máquina R$ 10, chocolate quente R$ 10, macchiato R$ 9, prensa francesa R$ 18, Hario V60 R$ 18, chás R$ 8
+- Bebidas frias: mate c/ Leite Ninho R$ 14, expresso tônica R$ 12, soda italiana R$ 15, sucos R$ 6, refrigerante, água e Toddynho R$ 5, energético R$ 15
+- Salgados: pão de queijo R$ 8, croissant e salgados R$ 12, queijo quente, misto quente, pão c/ requeijão gratinado e pão mineiro R$ 13, panini R$ 12, casadinho R$ 19, torta de frango R$ 16
+- Doces: brigadeiro R$ 8, bolo de pote R$ 18, bolo recheado R$ 26, bolo c/ cobertura R$ 12, cookies R$ 12 a R$ 16
 
 ## Opcional
+
+- [Cardápio em PDF](https://drenato-v.github.io/ruah/cardapio-ruah.pdf): cardápio completo com preços para baixar ou imprimir
 
 - [Como chegar (Google Maps)](https://www.google.com/maps/search/?api=1&query=Av.+Arthur+Nonato%2C+4001+-+Vila+Sinibaldi%2C+S%C3%A3o+Jos%C3%A9+do+Rio+Preto+-+SP%2C+15084-000)
 - [Instagram @ruahcafeteria](https://www.instagram.com/ruahcafeteria/): novidades, bolo do dia e avisos de horário

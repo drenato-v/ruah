@@ -8,6 +8,7 @@ Desenvolvido pela Axion — axion-brasil.com · @axion.brazil · WhatsApp (17) 9
 ```
 index.html          página (só HTML + dados estruturados JSON-LD)
 css/estilo.css      todos os estilos
+js/sacola.js        cardápio completo com preços (array MENU), sacola e pedido pelo WhatsApp
 js/main.js          interações: cardápio em abas, faixa, olhos, leque, vídeo, carregamento do 3D
 js/xicara3d.js      cena 3D do topo, já compilada (não editar à mão)
 fonte/xicara3d.js   código-fonte da cena 3D (bule de inox servindo café na xícara da Ruah)
@@ -44,9 +45,28 @@ npm run build:3d
 
 Todos usam a URL `https://drenato-v.github.io/ruah/`. Se o site for para um domínio próprio, troque essa URL em todos esses arquivos (busca e substitui).
 
+## Cardápio, sacola e pedido pelo WhatsApp
+
+- Preços e itens ficam no array `MENU` de `js/sacola.js` (fonte: cardápio impresso da loja, dez/2026). O número do WhatsApp fica em `WHATS` no mesmo arquivo.
+- Cada item tem um botão **+**; a sacola (botão flutuante) guarda os itens neste navegador, pede nome, "retirar no balcão" ou "comer aí" e observação, e abre o WhatsApp com a mensagem pronta.
+- Os painéis com fotos (array `CARD` em `js/main.js`) usam o campo `id` para ligar a foto ao item com preço; sem `id`, o botão leva ao cardápio completo.
+- O mesmo cardápio está repetido no `<noscript>` e no JSON-LD do `index.html`, e em `llms.txt`/`llms-full.txt`: ao mudar um preço, atualize lá também.
+
+## Cardápio em PDF
+
+`cardapio-ruah.pdf` (2 páginas A4: cardápio com preços + combos e pedido pelo WhatsApp, com QR codes) é baixado pelos botões do site. Ele é gerado a partir do `MENU` de `js/sacola.js`, então **depois de mudar um preço, gere o PDF de novo**:
+
+```
+cd fonte
+pip install playwright segno
+python -m playwright install chromium
+python gerar_cardapio_pdf.py
+```
+
+As fontes usadas no PDF ficam em `fonte/fontes/`.
+
 ## Ajustes pendentes com o cliente
 
-1. Cardápio (array `CARD` no script): itens vieram das fotos e dos slides da TV — confirmar o nome do "salgado assado", os sabores da soda italiana e os preços avulsos (só os combos têm preço: R$ 9 / 15 / 20).
-2. Horário de fechamento (hoje: ter a dom a partir das 8h, segunda fechado). Endereço já confirmado: Av. Arthur Nonato, 4001 – Vila Sinibaldi, CEP 15084-000 (Casa Viva Church).
-3. WhatsApp da cafeteria, se houver, para trocar o botão "Chamar no direct".
-4. Fotos do espaço (`espaco.jpg`) e do cappuccino (`cafe.jpg`) ainda são do Instagram.
+1. Confirmar o WhatsApp (18) 99656-4845 — o DDD 18 é de Presidente Prudente, Rio Preto é 17; está como veio no cardápio.
+2. Café coado, cappuccino ice e pão na chapa com queijo aparecem nas fotos mas não no cardápio impresso (ficaram sem botão de sacola).
+3. Fotos do espaço (`espaco.jpg`) e do cappuccino (`cafe.jpg`) ainda são do Instagram.

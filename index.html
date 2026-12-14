@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ruah Cafeteria — café e pão de queijo em São José do Rio Preto</title>
-<meta name="description" content="Ruah Cafeteria na Av. Arthur Nonato, 4001 (Vila Sinibaldi), em São José do Rio Preto (SP), no anexo da Igreja Casa Viva: espresso, cappuccino ice, café com chantilly, soda italiana, pão de queijo, pão com requeijão gratinado, misto quente e bolos. Combos de pão de queijo + espresso a partir de R$ 9. Terça a domingo, a partir das 8h.">
+<meta name="description" content="Ruah Cafeteria na Av. Arthur Nonato, 4001 (Vila Sinibaldi), em São José do Rio Preto (SP), no anexo da Igreja Casa Viva: espresso, cappuccino ice, café com chantilly, soda italiana, pão de queijo, pão com requeijão gratinado, misto quente e bolos. Combos de pão de queijo + espresso a partir de R$ 9. Terça a domingo, das 8h às 21h. Pedidos pelo WhatsApp.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://drenato-v.github.io/ruah/">
 <link rel="icon" href="img/favicon.png">
@@ -16,7 +16,7 @@
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Ruah Cafeteria">
 <meta property="og:title" content="Ruah Cafeteria — respira, toma um café">
-<meta property="og:description" content="Café passado na hora, pão de queijo quentinho e combos a partir de R$ 9. Av. Arthur Nonato, 4001, anexo da Igreja Casa Viva, em São José do Rio Preto. Terça a domingo, a partir das 8h.">
+<meta property="og:description" content="Café passado na hora, pão de queijo quentinho e combos a partir de R$ 9. Av. Arthur Nonato, 4001, anexo da Igreja Casa Viva, em São José do Rio Preto. Terça a domingo, das 8h às 21h. Pedidos pelo WhatsApp.">
 <meta property="og:url" content="https://drenato-v.github.io/ruah/">
 <meta property="og:image" content="https://drenato-v.github.io/ruah/img/og-ruah.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -41,7 +41,12 @@
         "https://drenato-v.github.io/ruah/img/espaco/mesas.webp",
         "https://drenato-v.github.io/ruah/img/espaco/vidro.webp"
       ],
-      "servesCuisine": ["Café", "Lanches", "Pão de queijo", "Doces"],
+      "servesCuisine": [
+        "Café",
+        "Lanches",
+        "Pão de queijo",
+        "Doces"
+      ],
       "priceRange": "R$",
       "currenciesAccepted": "BRL",
       "foundingDate": "2026",
@@ -58,12 +63,26 @@
       "openingHoursSpecification": [
         {
           "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-          "opens": "08:00"
+          "dayOfWeek": [
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "08:00",
+          "closes": "21:00"
         }
       ],
-      "sameAs": ["https://www.instagram.com/ruahcafeteria/"],
-      "hasMenu": { "@id": "https://drenato-v.github.io/ruah/#cardapio-menu" }
+      "sameAs": [
+        "https://www.instagram.com/ruahcafeteria/"
+      ],
+      "hasMenu": {
+        "@id": "https://drenato-v.github.io/ruah/#cardapio-menu"
+      },
+      "telephone": "+55 18 99656-4845",
+      "acceptsReservations": false
     },
     {
       "@type": "Menu",
@@ -75,43 +94,408 @@
           "@type": "MenuSection",
           "name": "Combos Ruah",
           "hasMenuItem": [
-            { "@type": "MenuItem", "name": "Combo 3 pães de queijo (mini) + 1 café espresso", "offers": { "@type": "Offer", "price": "9.00", "priceCurrency": "BRL" } },
-            { "@type": "MenuItem", "name": "Combo 6 pães de queijo (mini) + 1 café espresso", "offers": { "@type": "Offer", "price": "15.00", "priceCurrency": "BRL" } },
-            { "@type": "MenuItem", "name": "Combo 10 pães de queijo (mini) + 1 café espresso", "offers": { "@type": "Offer", "price": "20.00", "priceCurrency": "BRL" } }
+            {
+              "@type": "MenuItem",
+              "name": "Combo 3 pães de queijo (mini) + 1 café espresso",
+              "offers": {
+                "@type": "Offer",
+                "price": "9.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Combo 6 pães de queijo (mini) + 1 café espresso",
+              "offers": {
+                "@type": "Offer",
+                "price": "15.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Combo 10 pães de queijo (mini) + 1 café espresso",
+              "offers": {
+                "@type": "Offer",
+                "price": "20.00",
+                "priceCurrency": "BRL"
+              }
+            }
           ]
         },
         {
           "@type": "MenuSection",
-          "name": "Cafés e bebidas quentes",
+          "name": "Bebidas quentes",
           "hasMenuItem": [
-            { "@type": "MenuItem", "name": "Café espresso" },
-            { "@type": "MenuItem", "name": "Café coado" },
-            { "@type": "MenuItem", "name": "Café com chantilly" },
-            { "@type": "MenuItem", "name": "Cappuccino" },
-            { "@type": "MenuItem", "name": "Chocolate quente" },
-            { "@type": "MenuItem", "name": "Chá" }
+            {
+              "@type": "MenuItem",
+              "name": "Espresso",
+              "offers": {
+                "@type": "Offer",
+                "price": "8.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Espresso com chantilly",
+              "offers": {
+                "@type": "Offer",
+                "price": "10.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Cappuccino italiano",
+              "offers": {
+                "@type": "Offer",
+                "price": "14.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Cappuccino máquina",
+              "offers": {
+                "@type": "Offer",
+                "price": "10.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Chocolate quente",
+              "offers": {
+                "@type": "Offer",
+                "price": "10.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Macchiato",
+              "offers": {
+                "@type": "Offer",
+                "price": "9.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Prensa francesa",
+              "offers": {
+                "@type": "Offer",
+                "price": "18.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Hario V60",
+              "offers": {
+                "@type": "Offer",
+                "price": "18.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Chás",
+              "offers": {
+                "@type": "Offer",
+                "price": "8.00",
+                "priceCurrency": "BRL"
+              }
+            }
           ]
         },
         {
           "@type": "MenuSection",
-          "name": "Pra comer",
+          "name": "Bebidas frias",
           "hasMenuItem": [
-            { "@type": "MenuItem", "name": "Pão com requeijão gratinado" },
-            { "@type": "MenuItem", "name": "Pão de queijo" },
-            { "@type": "MenuItem", "name": "Misto quente" },
-            { "@type": "MenuItem", "name": "Pão na chapa com queijo" },
-            { "@type": "MenuItem", "name": "Croissant" },
-            { "@type": "MenuItem", "name": "Salgado assado" },
-            { "@type": "MenuItem", "name": "Bolo de cenoura com chocolate" }
+            {
+              "@type": "MenuItem",
+              "name": "Mate c/ Leite Ninho",
+              "offers": {
+                "@type": "Offer",
+                "price": "14.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Expresso tônica",
+              "offers": {
+                "@type": "Offer",
+                "price": "12.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Soda italiana",
+              "offers": {
+                "@type": "Offer",
+                "price": "15.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Refrigerante 200 ml",
+              "offers": {
+                "@type": "Offer",
+                "price": "5.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Suco de laranja 300 ml",
+              "offers": {
+                "@type": "Offer",
+                "price": "6.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Suco de uva 200 ml",
+              "offers": {
+                "@type": "Offer",
+                "price": "6.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Água c/ gás",
+              "offers": {
+                "@type": "Offer",
+                "price": "5.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Água",
+              "offers": {
+                "@type": "Offer",
+                "price": "5.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Toddynho",
+              "offers": {
+                "@type": "Offer",
+                "price": "5.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Energético",
+              "offers": {
+                "@type": "Offer",
+                "price": "15.00",
+                "priceCurrency": "BRL"
+              }
+            }
           ]
         },
         {
           "@type": "MenuSection",
-          "name": "Gelados",
+          "name": "Salgados",
           "hasMenuItem": [
-            { "@type": "MenuItem", "name": "Cappuccino ice" },
-            { "@type": "MenuItem", "name": "Soda italiana" },
-            { "@type": "MenuItem", "name": "Energético" }
+            {
+              "@type": "MenuItem",
+              "name": "Pão de queijo (50 g)",
+              "offers": {
+                "@type": "Offer",
+                "price": "8.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Croissant",
+              "offers": {
+                "@type": "Offer",
+                "price": "12.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Salgados",
+              "offers": {
+                "@type": "Offer",
+                "price": "12.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Pão na chapa",
+              "offers": {
+                "@type": "Offer",
+                "price": "6.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Queijo quente",
+              "offers": {
+                "@type": "Offer",
+                "price": "13.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Misto quente",
+              "offers": {
+                "@type": "Offer",
+                "price": "13.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Pão c/ requeijão gratinado",
+              "offers": {
+                "@type": "Offer",
+                "price": "13.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Casadinho (Nutella)",
+              "offers": {
+                "@type": "Offer",
+                "price": "19.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Pão mineiro (c/ queijo fresco)",
+              "offers": {
+                "@type": "Offer",
+                "price": "13.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Panini (pão de queijo recheado)",
+              "offers": {
+                "@type": "Offer",
+                "price": "12.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Torta de frango",
+              "offers": {
+                "@type": "Offer",
+                "price": "16.00",
+                "priceCurrency": "BRL"
+              }
+            }
+          ]
+        },
+        {
+          "@type": "MenuSection",
+          "name": "Doces",
+          "hasMenuItem": [
+            {
+              "@type": "MenuItem",
+              "name": "Brigadeiro",
+              "offers": {
+                "@type": "Offer",
+                "price": "8.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Bolo de pote",
+              "offers": {
+                "@type": "Offer",
+                "price": "18.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Bolo recheado",
+              "offers": {
+                "@type": "Offer",
+                "price": "26.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Bolo c/ cobertura",
+              "offers": {
+                "@type": "Offer",
+                "price": "12.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Cookie tradicional",
+              "offers": {
+                "@type": "Offer",
+                "price": "12.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Cookie Nutella",
+              "offers": {
+                "@type": "Offer",
+                "price": "15.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Cookie red velvet",
+              "offers": {
+                "@type": "Offer",
+                "price": "16.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Cookie cacau black",
+              "offers": {
+                "@type": "Offer",
+                "price": "15.00",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Cookie flor de sal",
+              "offers": {
+                "@type": "Offer",
+                "price": "15.00",
+                "priceCurrency": "BRL"
+              }
+            }
           ]
         }
       ]
@@ -126,7 +510,9 @@
       "uploadDate": "2026-11-26",
       "duration": "PT20S",
       "inLanguage": "pt-BR",
-      "publisher": { "@id": "https://drenato-v.github.io/ruah/#cafeteria" }
+      "publisher": {
+        "@id": "https://drenato-v.github.io/ruah/#cafeteria"
+      }
     },
     {
       "@type": "WebSite",
@@ -134,7 +520,9 @@
       "name": "Ruah Cafeteria",
       "url": "https://drenato-v.github.io/ruah/",
       "inLanguage": "pt-BR",
-      "publisher": { "@id": "https://drenato-v.github.io/ruah/#cafeteria" }
+      "publisher": {
+        "@id": "https://drenato-v.github.io/ruah/#cafeteria"
+      }
     }
   ]
 }
@@ -159,7 +547,7 @@
   <div class="wrap nav">
     <a class="marca" href="#inicio" aria-label="Ruah Cafeteria — início"><img src="img/logo.webp" alt=""><span>Ruah</span></a>
     <nav aria-label="Seções">
-      <a href="#cardapio">Cardápio</a><a href="#combos">Combos</a><a href="#a-ruah">A Ruah</a><a href="#visite">Visite</a>
+      <a href="#cardapio">Cardápio</a><a href="#combos">Combos</a><a href="#menu-completo">Pedir</a><a href="#a-ruah">A Ruah</a><a href="#visite">Visite</a>
       <a class="ig" href="https://www.instagram.com/ruahcafeteria/" target="_blank" rel="noopener">@ruahcafeteria</a>
     </nav>
   </div>
@@ -172,7 +560,7 @@
       <p>Café passado na hora, pão quentinho saindo do forno e um cantinho pra desacelerar. A Ruah fica no anexo da Igreja Casa Viva, na Av. Arthur Nonato, em São José do Rio Preto.</p>
       <div class="acoes">
         <a class="btn btn-creme seta" href="#cardapio">Ver o cardápio</a>
-        <a class="btn btn-linha" href="#visite">Como chegar</a>
+        <a class="btn btn-linha" href="#menu-completo">Fazer pedido</a>
       </div>
     </div>
     <div class="hero-foto">
@@ -183,7 +571,7 @@
         <text><textPath href="#circ">CAFÉ COM FÉ • DESDE 2026 • RIO PRETO •</textPath></text>
         <image href="img/logo.webp" x="58" y="58" width="84" height="84"/>
       </svg>
-      <div class="dia">Ter a dom · 8h<small>a partir das 8h da manhã</small></div>
+      <div class="dia">Ter a dom · 8h às 21h<small>pede pelo WhatsApp</small></div>
       <div class="xic3d" id="xic3d"></div>
       <div id="hero-flut"></div>
     </div>
@@ -204,13 +592,7 @@
     <p>Do espresso curtinho ao pão com requeijão gratinado. Escolha uma categoria e passeie pelos itens.</p>
   </div>
   <div id="paineis"></div>
-  <noscript>
-    <div class="wrap cardapio-texto">
-      <h3>Cafés e bebidas quentes</h3><p>Café espresso · Café coado · Café com chantilly · Cappuccino · Chocolate quente · Chá</p>
-      <h3>Pra comer</h3><p>Pão com requeijão gratinado · Pão de queijo · Misto quente · Pão na chapa com queijo · Croissant · Salgado assado · Bolo de cenoura com chocolate</p>
-      <h3>Gelados</h3><p>Cappuccino ice · Soda italiana · Energético</p>
-    </div>
-  </noscript>
+  
 </section>
 
 <section class="combos" id="combos">
@@ -220,12 +602,16 @@
       <h2>Combos <span class="script">Ruah</span></h2>
       <p class="sub">Pão de queijo mini saindo do forno + um café espresso. Escolhe o tamanho da fome:</p>
       <ul class="tickets">
-        <li class="ticket"><span class="qtd">3<small>mini</small></span><p>3 pães de queijo (mini)<span>+ 1 café espresso</span></p><span class="preco"><sup>R$</sup>9</span></li>
-        <li class="ticket"><span class="qtd">6<small>mini</small></span><p>6 pães de queijo (mini)<span>+ 1 café espresso</span></p><span class="preco"><sup>R$</sup>15</span></li>
-        <li class="ticket"><span class="qtd">10<small>mini</small></span><p>10 pães de queijo (mini)<span>+ 1 café espresso</span></p><span class="preco"><sup>R$</sup>20</span></li>
+        <li class="ticket"><span class="qtd">3<small>mini</small></span><p>3 pães de queijo (mini)<span>+ 1 café espresso</span></p><span class="preco"><sup>R$</sup>9</span><button type="button" class="tk-add" data-mais="combo-3" aria-label="Colocar combo de 3 pães de queijo na sacola">+</button></li>
+        <li class="ticket"><span class="qtd">6<small>mini</small></span><p>6 pães de queijo (mini)<span>+ 1 café espresso</span></p><span class="preco"><sup>R$</sup>15</span><button type="button" class="tk-add" data-mais="combo-6" aria-label="Colocar combo de 6 pães de queijo na sacola">+</button></li>
+        <li class="ticket"><span class="qtd">10<small>mini</small></span><p>10 pães de queijo (mini)<span>+ 1 café espresso</span></p><span class="preco"><sup>R$</sup>20</span><button type="button" class="tk-add" data-mais="combo-10" aria-label="Colocar combo de 10 pães de queijo na sacola">+</button></li>
       </ul>
     </div>
   </div>
+</section>
+
+<section class="menu-completo" id="menu-completo">
+  <noscript><div class="wrap cardapio-texto"><h2>Cardápio completo</h2><h3>Combos Ruah</h3><p>3 pães de queijo (mini) + 1 café espresso R$ 9 · 6 pães de queijo (mini) + 1 café espresso R$ 15 · 10 pães de queijo (mini) + 1 café espresso R$ 20</p><h3>Bebidas quentes</h3><p>Espresso R$ 8 · Espresso com chantilly R$ 10 · Cappuccino italiano R$ 14 · Cappuccino máquina R$ 10 · Chocolate quente R$ 10 · Macchiato R$ 9 · Prensa francesa R$ 18 · Hario V60 R$ 18 · Chás R$ 8</p><h3>Bebidas frias</h3><p>Mate c/ Leite Ninho R$ 14 · Expresso tônica R$ 12 · Soda italiana R$ 15 · Refrigerante 200 ml R$ 5 · Suco de laranja 300 ml R$ 6 · Suco de uva 200 ml R$ 6 · Água c/ gás R$ 5 · Água R$ 5 · Toddynho R$ 5 · Energético R$ 15</p><h3>Salgados</h3><p>Pão de queijo (50 g) R$ 8 · Croissant R$ 12 · Salgados R$ 12 · Pão na chapa R$ 6 · Queijo quente R$ 13 · Misto quente R$ 13 · Pão c/ requeijão gratinado R$ 13 · Casadinho (Nutella) R$ 19 · Pão mineiro (c/ queijo fresco) R$ 13 · Panini (pão de queijo recheado) R$ 12 · Torta de frango R$ 16</p><h3>Doces</h3><p>Brigadeiro R$ 8 · Bolo de pote R$ 18 · Bolo recheado R$ 26 · Bolo c/ cobertura R$ 12 · Cookie tradicional R$ 12 · Cookie Nutella R$ 15 · Cookie red velvet R$ 16 · Cookie cacau black R$ 15 · Cookie flor de sal R$ 15</p><p>Pedidos pelo WhatsApp (18) 99656-4845. <a href="cardapio-ruah.pdf" download>Baixar cardápio em PDF</a></p></div></noscript>
 </section>
 
 <section class="historia" id="a-ruah">
@@ -240,7 +626,7 @@
     <div class="hist-grid">
       <div class="col">
         <div class="blob b1"><img src="img/espaco/prateleira-plantas.webp" alt="Prateleira suspensa com plantas e luz de LED sobre o balcão da Ruah" loading="lazy"></div>
-        <div class="blob b3 blob-horario"><p>Terça a domingo<span class="script">desde as 8h</span></p></div>
+        <div class="blob b3 blob-horario"><p>Terça a domingo<span class="script">das 8h às 21h</span></p></div>
       </div>
       <div class="hist-txt">
         <h2>Um sopro de calma no meio do dia</h2>
@@ -285,8 +671,8 @@
       <div class="cartao">
         <h3>Horários</h3>
         <ul class="horas">
-          <li><span>Terça a sábado</span><b>a partir das 8h</b></li>
-          <li><span>Domingo</span><b>a partir das 8h</b></li>
+          <li><span>Terça a sábado</span><b>8h às 21h</b></li>
+          <li><span>Domingo</span><b>8h às 21h</b></li>
           <li class="fechado"><span>Segunda-feira</span><b>fechado</b></li>
         </ul>
         <span class="script">A gente te espera!</span>
@@ -295,8 +681,10 @@
         <h3>Onde fica</h3>
         <address class="endereco"><b>Av. Arthur Nonato, 4001</b><br>Vila Sinibaldi · São José do Rio Preto — SP<br>CEP 15084-000 · anexo da Igreja Casa Viva</address>
         <div class="acoes">
-          <a class="btn btn-escuro seta" href="https://www.google.com/maps/search/?api=1&query=Av.+Arthur+Nonato%2C+4001+-+Vila+Sinibaldi%2C+S%C3%A3o+Jos%C3%A9+do+Rio+Preto+-+SP%2C+15084-000" target="_blank" rel="noopener">Abrir no mapa</a>
+          <a class="btn btn-contorno seta" href="https://www.google.com/maps/search/?api=1&query=Av.+Arthur+Nonato%2C+4001+-+Vila+Sinibaldi%2C+S%C3%A3o+Jos%C3%A9+do+Rio+Preto+-+SP%2C+15084-000" target="_blank" rel="noopener">Abrir no mapa</a>
+          <a class="btn btn-escuro" href="https://wa.me/5518996564845" target="_blank" rel="noopener">WhatsApp (18) 99656-4845</a>
           <a class="btn btn-contorno" href="https://www.instagram.com/ruahcafeteria/" target="_blank" rel="noopener">Chamar no direct</a>
+          <a class="btn btn-contorno" href="cardapio-ruah.pdf" download="Cardapio Ruah Cafeteria.pdf">Cardápio em PDF</a>
         </div>
       </div>
     </div>
@@ -322,7 +710,7 @@
     <div class="rod-grid">
       <div class="rod-ruah">
         <img src="img/logo.webp" alt="Ruah Cafeteria">
-        <p><b>Ruah Cafeteria</b><br>Av. Arthur Nonato, 4001 · Vila Sinibaldi<br>São José do Rio Preto, SP · anexo da Igreja Casa Viva<br>Terça a domingo, a partir das 8h</p>
+        <p><b>Ruah Cafeteria</b><br>Av. Arthur Nonato, 4001 · Vila Sinibaldi<br>São José do Rio Preto, SP · anexo da Igreja Casa Viva<br>Terça a domingo, das 8h às 21h<br>WhatsApp (18) 99656-4845 · <a href="cardapio-ruah.pdf" download="Cardapio Ruah Cafeteria.pdf">cardápio em PDF</a></p>
       </div>
       <div class="rodape-axion">
         <a href="https://axion-brasil.com" target="_blank" rel="noopener" class="axion-logo"><img src="img/axion.webp" alt="Axion"></a>
@@ -339,6 +727,7 @@
   <div class="gigante" aria-hidden="true">respira. <span class="script">toma um café.</span></div>
 </footer>
 
+<script src="js/sacola.js" defer></script>
 <script src="js/main.js" defer></script>
 </body>
 </html>
